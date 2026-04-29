@@ -30,6 +30,23 @@ Cristo morreu por todos, a fim de que aqueles que vivem não vivam já para si, 
 !Rm 8:17
 Se somos filhos, somos também herdeiros: herdeiros de Deus e co-herdeiros de Cristo. Se, pois, sofremos com Ele, com Ele seremos glorificados. Aleluia.
 
+[Graduale1]
+!Gal 6:14
+v. Nunca, porém, Deus permita que me glorie senão na Cruz de Nosso Senhor Jesus Cristo, por quem o mundo está crucificado para mim, como eu o estou para o mundo.
+!1 Cor 2:2
+v. Eu julguei não saber outra coisa entre vós senão Jesus Cristo, e este crucificado. Aleluia, aleluia.
+!1 Pet 2:21.
+v. Cristo sofreu por nós, deixando-vos o exemplo para que sigais os seus passos. Aleluia.
+
+[Tractus]
+!1 Pet 4:1
+v. Tendo Cristo sofrido na carne, armai-vos também vós deste mesmo pensamento; pois quem sofreu na carne rompeu com o pecado.
+!2 Cor 4:10
+v. Trazemos sempre em nosso corpo a mortificação de Jesus, para que também a vida de Jesus se manifeste em nossos corpos.
+!Heb 12:2
+v. Tendo os olhos postos em Jesus, autor e consumador da fé, o qual, pela alegria que Lhe estava proposta, suportou a Cruz, desprezando a ignomínia, e está sentado à direita do trono de Deus.
+
+[Evangelium]
 @Sancti/04-25:Evangelium
 
 [Offertorium]
@@ -37,7 +54,7 @@ Se somos filhos, somos também herdeiros: herdeiros de Deus e co-herdeiros de Cr
 Vivei no amor, assim como Cristo nos amou e se entregou voluntariemente por nós, como oblação e vítima oferecida a Deus em suave odor. Aleluia.
 
 [Secreta]
-Permiti, Senhor, que estes mystérios da vossa Paixão e morte nos inspirem o fervor celestial com que S. Paulo, celebrando-os, ofereceu o seu corpo como uma hóstia viva, santa e agradável a vossos olhos.
+Permiti, Senhor, que estes mistérios da vossa Paixão e morte nos inspirem o fervor celestial com que S. Paulo, celebrando-os, ofereceu o seu corpo como uma hóstia viva, santa e agradável a vossos olhos.
 $Qui vivis
 
 [Communio]

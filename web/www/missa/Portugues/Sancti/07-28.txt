@@ -35,5 +35,5 @@ $Per Dominum
 @Commune/C3:Communio
 
 [Postcommunio]
-Deixai-Vos aplacar, Senhor, pela intercessão dos vossos Santos Nazário, Celso, Vítor e Inocêncio e, Vos suplicamos, permiti que estes mystérios, celebrados temporalmente, nos façam alcançar a salvação perpétua.
+Deixai-Vos aplacar, Senhor, pela intercessão dos vossos Santos Nazário, Celso, Vítor e Inocêncio e, Vos suplicamos, permiti que estes mistérios, celebrados temporalmente, nos façam alcançar a salvação perpétua.
 $Per Dominum

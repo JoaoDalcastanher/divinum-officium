@@ -11,7 +11,7 @@ Permiti, Senhor, que nos favoreça o contínuo auxílio dos vossos Santos Márti
 $Per Dominum
 
 [Secreta]
-Atendei, Senhor, às preces do vosso povo e recebei as suas ofertas, a fim de que, pela intercessão dos vossos Santos Mártires, a oblação destes mystérios Vos seja agradável.
+Atendei, Senhor, às preces do vosso povo e recebei as suas ofertas, a fim de que, pela intercessão dos vossos Santos Mártires, a oblação destes mistérios Vos seja agradável.
 $Per Dominum.
 
 [Postcommunio]

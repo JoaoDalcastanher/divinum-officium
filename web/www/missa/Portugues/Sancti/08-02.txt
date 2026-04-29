@@ -43,7 +43,7 @@ Foi predestinado pelo alto para levar o povo à penitência; e fez desaparecer a
 Honra o Senhor, oferecendo-Lhe alguma coisa que te pertença: dá-lhe primícias de todos teus frutos. Ninguém proíba de praticar o bem a quem pode fazê-lo: e, se és capaz de fazer algum bem, fá-lo.
 
 [Secreta]
-Senhor Jesus Cristo acendei nos nossos corações o fogo celestial do sacrifício para os consumir em odor de santidade, pois concedestes ao B. Afonso Maria a graça de celebrar estes mystérios e de se oferecer a Vós, pelo mesmo mystério, como vítima sagrada.
+Senhor Jesus Cristo acendei nos nossos corações o fogo celestial do sacrifício para os consumir em odor de santidade, pois concedestes ao B. Afonso Maria a graça de celebrar estes mistérios e de se oferecer a Vós, pelo mesmo mystério, como vítima sagrada.
 $Qui vivis
 
 [Communio]
@@ -51,5 +51,5 @@ $Qui vivis
 Este grande Pontífice, que durante a sua vida sustentou a casa do Senhor e empregou os seus dias em fortificar o templo, apareceu, como uma chama, a arder e, como o incenso, abrasado no fogo!
 
 [Postcommunio]
-Ó Deus, que tornastes o B. Afonso Maria, vosso Confessor e Pontífice, fiel dispensador e pregador dos divinos mystérios, permiti que pelas suas preces e méritos os vossos fiéis os recebam frequentemente e, recebendo-os, Vos louvem incessantemente.
+Ó Deus, que tornastes o B. Afonso Maria, vosso Confessor e Pontífice, fiel dispensador e pregador dos divinos mistérios, permiti que pelas suas preces e méritos os vossos fiéis os recebam frequentemente e, recebendo-os, Vos louvem incessantemente.
 $Per Dominum

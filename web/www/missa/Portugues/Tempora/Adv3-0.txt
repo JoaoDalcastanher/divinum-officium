@@ -39,7 +39,7 @@ Naquele tempo, os judeus enviaram de Jerusalém alguns sacerdotes e levitas a Jo
 Abençoastes Senhor, a vossa terra; e livrastes Jacob do cativeiro: perdoastes a iniquidade do vosso povo.
 
 [Secreta]
-Senhor, Vos suplicamos, fazei que a nossa piedade Vos ofereça continuamente o sacrifício desta hóstia, para que ela nos alcance aquelas graças para que instituístes estes sagrados mystérios, produzindo em nós de uma maneira admirável a salvação que esperamos da vossa bondade.
+Senhor, Vos suplicamos, fazei que a nossa piedade Vos ofereça continuamente o sacrifício desta hóstia, para que ela nos alcance aquelas graças para que instituístes estes sagrados mistérios, produzindo em nós de uma maneira admirável a salvação que esperamos da vossa bondade.
 $Per Dominum
 
 [Communio]
@@ -47,5 +47,5 @@ $Per Dominum
 Dizei:«Pusilânimes, confortai-vos e nada receeis: Eis que vem o nosso Deus e nos salvará».
 
 [Postcommunio]
-Imploramos, Senhor, a vossa clemência, a fim de que estes divinos mystérios, purificando-nos dos nossos vícios, nos Preparem para a solenidade que se aproxima.
+Imploramos, Senhor, a vossa clemência, a fim de que estes divinos mistérios, purificando-nos dos nossos vícios, nos Preparem para a solenidade que se aproxima.
 $Per Dominum
